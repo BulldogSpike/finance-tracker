@@ -9,7 +9,7 @@ export interface Category {
 
 export interface Transaction {
   id: string;
-  date: string; // ISO-строка
+  date: string; 
   amount: number;
   type: TransactionType;
   categoryId: string;
